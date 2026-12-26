@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+.vscode/
+.pytest_cache/
+*.log
+
+data/raw/
+data/satellite/
+data/disease_images/
+models/**/*.h5
+models/**/*.keras
+models/**/*.pkl
